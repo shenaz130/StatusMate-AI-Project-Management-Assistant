@@ -1,0 +1,7 @@
+﻿task_id,meeting_id,snapshot_date,task,owner,due_date,status
+T001,M01,2026-10-05,Scope document,Priya,2026-10-09,In progress
+T002,M01,2026-10-05,Stakeholder list,Sam,2026-10-05,Done
+T003,M01,2026-10-05,Sponsor availability,,,To do
+T004,M02,2026-10-12,UI design,Alex,2026-10-12,Done
+T005,M02,2026-10-12,Login API integration,Sam,2026-10-15,In progress
+T006,M02,2026-10-12,Test credentials,Morgan,2026-10-14,Blocked
